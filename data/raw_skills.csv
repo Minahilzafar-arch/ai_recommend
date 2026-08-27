@@ -1,0 +1,9 @@
+Job_Role,Category,Required_Skills
+Data Scientist,Data & AI,Python SQL Machine Learning Data Analysis Statistics Pandas NumPy Visualization R Data Mining
+DevOps Engineer,Cloud & Infra,AWS Docker Kubernetes CI/CD Automation Linux Cloud Infrastructure Git Terraform Ansible Scripting
+Backend Developer,Software Development,Java Python SQL APIs Microservices Node.js PostgreSQL System Design Express REST Redis
+Cloud Architect,Cloud & Infra,AWS Cloud Infrastructure Enterprise Docker Kubernetes Network Security Automation Terraform Azure GCP Architecture
+Frontend Developer,Software Development,JavaScript React HTML CSS Web Design Frontend UI/UX TypeScript Redux Tailwind Frameworks
+Machine Learning Engineer,Data & AI,Python Machine Learning Deep Learning TensorFlow PyTorch Data Analysis Computer Vision NLP Scikit-Learn Algorithms
+Cybersecurity Analyst,Security,Network Security Linux Cryptography Penetration Testing Firewalls SIEM Identity Access Encryption Compliance
+Mobile App Developer,Software Development,Flutter React Native Swift Kotlin Mobile UI iOS Android APIs State Management REST App Development
